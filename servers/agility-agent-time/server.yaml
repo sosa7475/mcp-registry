@@ -1,0 +1,22 @@
+name: agility-agent-time
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+  - productivity
+  - time-tracking
+  - remote
+about:
+  title: Agility Agent Time
+  description: Track AI task duration, human review time and handoffs. Compare effort
+    across projects and models.
+  icon: https://time.agilityworkspace.com/time-clock.svg
+remote:
+  transport_type: streamable-http
+  url: https://agilityos.co/api/mcp/agility-time-clock/mcp
+oauth:
+- provider: agility-agent-time
+  secret: agility-agent-time.personal_access_token
+  env: AGILITY_AGENT_TIME_PERSONAL_ACCESS_TOKEN

@@ -1,0 +1,22 @@
+name: agility-agent-crm
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+  - productivity
+  - contact-management
+  - remote
+about:
+  title: Agility Agent CRM
+  description: Find and update shared contacts, log customer meetings and track lifecycle
+    stages across AI agents.
+  icon: https://crm.agilityworkspace.com/crm/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://agilityos.co/api/mcp/agility-contacts/mcp
+oauth:
+- provider: agility-agent-crm
+  secret: agility-agent-crm.personal_access_token
+  env: AGILITY_AGENT_CRM_PERSONAL_ACCESS_TOKEN

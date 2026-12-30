@@ -1,0 +1,22 @@
+name: agility-pipeline
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+  - productivity
+  - task-management
+  - remote
+about:
+  title: Agility Pipeline
+  description: Create tasks for AI agents, assign owners and due dates, and find blocked
+    work by project goal.
+  icon: https://agilityos.co/tasks.svg
+remote:
+  transport_type: streamable-http
+  url: https://agilityos.co/api/mcp/agility-pipeline/mcp
+oauth:
+- provider: agility-pipeline
+  secret: agility-pipeline.personal_access_token
+  env: AGILITY_PIPELINE_PERSONAL_ACCESS_TOKEN
